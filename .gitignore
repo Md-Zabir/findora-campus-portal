@@ -1,0 +1,8 @@
+/config.local.php
+/uploads/*
+!/uploads/.htaccess
+!/uploads/.gitkeep
+.env
+.DS_Store
+Thumbs.db
+*.log
