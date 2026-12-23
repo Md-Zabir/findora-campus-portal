@@ -14,7 +14,7 @@ A beginner-friendly university lost-and-found portal built with procedural PHP a
 
 PHP 8+, MySQL/MariaDB, PDO, HTML5, CSS3, Bootstrap 5, JavaScript, and XAMPP.
 
-Bootstrap 5 styles and scripts are loaded from jsDelivr. The application itself and its database run locally; an internet connection is needed for Bootstrap assets unless you replace those links with a local Bootstrap copy.
+Bootstrap 5 CSS and JavaScript are included in `assets/vendor/` and served locally, so the interface has no runtime CDN dependency.
 
 ## Installation with XAMPP
 
@@ -54,6 +54,7 @@ No screenshots are included yet. Add screenshots of the homepage, student dashbo
 admin/                 Administrator pages
 assets/css/             Responsive site styles
 assets/js/              Confirmation interactions
+assets/vendor/          Local Bootstrap 5 assets and license
 config/                 PDO connection
 database/               MySQL schema and sample data
 includes/               Shared bootstrap, security and layout helpers
