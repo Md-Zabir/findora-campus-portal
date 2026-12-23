@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Navy campus backpack</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e4e6ff"/><stop offset="1" stop-color="#d0d5f4"/></linearGradient>
+    <linearGradient id="bag" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#526896"/><stop offset="1" stop-color="#293b64"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#2a345b" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="800" height="500" rx="36" fill="url(#bg)"/>
+  <circle cx="615" cy="113" r="90" fill="#fff" opacity=".38"/>
+  <path d="M0 395q210-77 425-11t375-16v132H0z" fill="#bcc5ea" opacity=".62"/>
+  <g filter="url(#shadow)">
+    <path d="M284 204q0-117 116-117t116 117v175q0 48-49 48H333q-49 0-49-48z" fill="url(#bag)"/>
+    <path d="M337 181q0-64 63-64t63 64" fill="none" stroke="#263958" stroke-width="20"/>
+    <path d="M317 232q83-34 166 0v116q0 28-29 28h-108q-29 0-29-28z" fill="#405783"/>
+    <path d="M340 257h120q11 0 11 11v43q0 11-11 11H340q-11 0-11-11v-43q0-11 11-11" fill="#5973a5"/>
+    <path d="M374 322v25q0 15 15 15h1q15 0 15-15v-25" fill="none" stroke="#cfdef7" stroke-width="8"/>
+    <path d="M287 267h-25v99h25m229-99h25v99h-25" fill="none" stroke="#263958" stroke-width="15" stroke-linecap="round"/>
+    <path d="M341 423h-31m186 0h-31" stroke="#263958" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <path d="m147 156 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#fff" opacity=".82"/>
+</svg>

@@ -30,7 +30,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'email' => $email,
                 'role' => 'student',
             ];
-            flash('success', 'Your account is ready. Welcome to CampusFind!');
+            flash('success', 'Your account is ready. Welcome to Findora!');
             redirect('student/dashboard.php');
         }
     }

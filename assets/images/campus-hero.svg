@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Campus community finding lost belongings</title>
+  <desc id="desc">Illustration of a campus building, a student, and floating item cards.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#b9fff0"/>
+      <stop offset="1" stop-color="#88c9ff"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#dce8f8"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#071a33" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <circle cx="338" cy="228" r="205" fill="url(#sky)" opacity=".94"/>
+  <circle cx="478" cy="93" r="35" fill="#fff" opacity=".62"/>
+  <path d="M92 375h458" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".58"/>
+  <g filter="url(#shadow)">
+    <path d="M180 203 323 127l143 76v165H180z" fill="url(#building)"/>
+    <path d="m160 208 163-91 163 91v21L323 138l-163 91z" fill="#fff"/>
+    <path d="M238 250h49v55h-49zm121 0h49v55h-49z" fill="#8fc8e8"/>
+    <path d="M294 269a29 29 0 0 1 58 0v99h-58z" fill="#3c6585"/>
+    <path d="M199 368h248" stroke="#b8cada" stroke-width="8"/>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="130" cy="266" r="27" fill="#f3bd91"/>
+    <path d="M102 261q7-42 45-28 15 6 15 29-20-17-60-1" fill="#253b59"/>
+    <path d="M91 366q4-74 39-74t40 74" fill="#ffb267"/>
+    <path d="M112 350h-27l-17 58h31zm34 0h28l17 58h-31z" fill="#213c5c"/>
+    <path d="m98 316-31 34m93-34 28 31" stroke="#f3bd91" stroke-width="14" stroke-linecap="round"/>
+    <path d="M97 405h-25m115 0h-24" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)" transform="rotate(-8 468 192)">
+    <rect x="427" y="146" width="118" height="91" rx="18" fill="#fff"/>
+    <circle cx="466" cy="190" r="19" fill="#2b7bd2"/>
+    <path d="M500 180h28m-28 18h20" stroke="#92a9c2" stroke-width="8" stroke-linecap="round"/>
+    <path d="m457 220 9 9 19-21" fill="none" stroke="#25b49e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#shadow)" transform="rotate(8 510 324)">
+    <rect x="473" y="286" width="79" height="104" rx="20" fill="#fff"/>
+    <rect x="493" y="302" width="40" height="69" rx="12" fill="#46b9d1"/>
+    <path d="M502 297h22v9h-22z" fill="#28658b"/>
+    <path d="M498 345h30" stroke="#b5ecf2" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <circle cx="102" cy="171" r="8" fill="#fff"/>
+  <circle cx="532" cy="117" r="7" fill="#fff"/>
+  <path d="m111 125 5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z" fill="#fff" opacity=".86"/>
+</svg>

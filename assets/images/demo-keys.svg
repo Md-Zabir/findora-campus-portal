@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Silver keys with a red key tag</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fce2e1"/><stop offset="1" stop-color="#f6c6d1"/></linearGradient>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8ffff"/><stop offset=".5" stop-color="#93b3c5"/><stop offset="1" stop-color="#e7f6fb"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#704254" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="800" height="500" rx="36" fill="url(#bg)"/>
+  <circle cx="180" cy="105" r="78" fill="#fff" opacity=".4"/>
+  <path d="M0 398q200-76 405-7t395-14v123H0z" fill="#ecb9ca" opacity=".52"/>
+  <g filter="url(#shadow)" transform="rotate(-15 399 253)">
+    <circle cx="322" cy="210" r="69" fill="none" stroke="url(#metal)" stroke-width="24"/>
+    <circle cx="322" cy="210" r="26" fill="#d7e8ef"/>
+    <path d="M376 256 531 411m-40-40 29-28m-63-4 28-29" fill="none" stroke="url(#metal)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m457 337 56-56 87 87-56 56z" fill="#e5575c"/>
+    <circle cx="495" cy="327" r="8" fill="#ffe5dd"/>
+    <path d="m472 365 42 42" stroke="#ff9d98" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="398" cy="287" r="39" fill="none" stroke="url(#metal)" stroke-width="17"/>
+    <path d="m427 314 112 112m-28-28 23-22m-49-2 23-23" fill="none" stroke="url(#metal)" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <circle cx="620" cy="125" r="12" fill="#fff" opacity=".65"/>
+</svg>

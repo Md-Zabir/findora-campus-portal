@@ -1,6 +1,6 @@
-# Lost and Found Management System
+# Findora Campus Portal
 
-A beginner-friendly university lost-and-found portal built with procedural PHP and MySQL. Students can report lost or found belongings, search approved campus listings, and request item recovery. Administrators review reports and requests and manage student accounts and categories.
+Findora is a beginner-friendly university lost-and-found portal built with procedural PHP and MySQL. Students can report lost or found belongings, search approved campus listings, and request item recovery. Administrators review reports and requests and manage student accounts and categories.
 
 ## Features
 
@@ -9,6 +9,7 @@ A beginner-friendly university lost-and-found portal built with procedural PHP a
 - **Administrator:** role-protected dashboard and activity statistics; review/approve/reject/resolve/remove item reports; approve/reject recovery requests; enable or disable student accounts; add, rename and remove categories.
 - Password hashing, prepared PDO statements, output escaping, session authorization, CSRF tokens, and validated JPG/PNG/WebP uploads (5 MB maximum).
 - Responsive Bootstrap 5 interface with custom styling.
+- Locally served campus hero artwork and illustrated sample item photographs.
 
 ## Technologies
 
@@ -41,6 +42,8 @@ The SQL file seeds these accounts. Change these passwords before using the appli
 | Administrator | `admin@university.edu` | `Admin123!` |
 | Student | `student@university.edu` | `Student123!` |
 | Student | `jordan@university.edu` | `Student123!` |
+| Student | `morgan.sample@example.com` | `Student123!` |
+| Student | `jamie.sample@example.com` | `Student123!` |
 
 New users can register as students. Administrator access cannot be selected through the public registration form.
 

@@ -45,12 +45,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 page_header($item['title']);
+$imageUrl = item_image_url($item['image']);
 ?>
 <a class="text-decoration-none" href="<?= e(url()) ?>">&larr; Back to listings</a>
 <div class="row g-4 mt-2">
     <div class="col-12 col-lg-7">
-        <?php if ($item['image']): ?>
-            <img class="item-detail-image" src="<?= e(url('uploads/' . rawurlencode($item['image']))) ?>" alt="<?= e($item['title']) ?>">
+        <?php if ($imageUrl): ?>
+            <img class="item-detail-image" src="<?= e($imageUrl) ?>" alt="<?= e($item['title']) ?>">
         <?php else: ?>
             <div class="image-placeholder rounded-3" style="height:320px" aria-hidden="true">⌕</div>
         <?php endif; ?>

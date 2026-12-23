@@ -34,7 +34,7 @@ page_header('Log in');
 <div class="auth-wrap">
     <div class="form-card">
         <div class="eyebrow">Welcome back</div>
-        <h1 class="section-heading h2 mb-4">Log in to CampusFind</h1>
+        <h1 class="section-heading h2 mb-4">Log in to Findora</h1>
         <form method="post">
             <?= csrf_field() ?>
             <div class="mb-3"><label class="form-label" for="email">Email address</label><input class="form-control" id="email" name="email" type="email" maxlength="190" autocomplete="username" required></div>

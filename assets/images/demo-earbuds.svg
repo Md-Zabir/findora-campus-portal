@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Wireless earbuds in a charging case</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e4edff"/><stop offset="1" stop-color="#c5d5f7"/></linearGradient>
+    <linearGradient id="case" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#34445f"/><stop offset="1" stop-color="#17243a"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#243958" flood-opacity=".24"/></filter>
+  </defs>
+  <rect width="800" height="500" rx="36" fill="url(#bg)"/>
+  <circle cx="640" cy="92" r="70" fill="#fff" opacity=".4"/>
+  <circle cx="155" cy="390" r="100" fill="#fff" opacity=".26"/>
+  <path d="M0 400q190-88 394-9t406-16v125H0z" fill="#b9c9ee" opacity=".56"/>
+  <g filter="url(#shadow)">
+    <rect x="236" y="227" width="328" height="164" rx="74" fill="url(#case)"/>
+    <path d="M246 283q154 31 308 0" fill="none" stroke="#65738a" stroke-width="8" opacity=".65"/>
+    <circle cx="400" cy="340" r="8" fill="#88dfd2"/>
+    <path d="M315 166v-38a29 29 0 1 1 58 0v39q0 17-17 17h-10q-31 0-31-18" fill="#283751"/>
+    <path d="M343 180v30" stroke="#283751" stroke-width="19" stroke-linecap="round"/>
+    <path d="M430 164v-37a29 29 0 1 1 58 0v40q0 17-17 17h-10q-31 0-31-20" fill="#283751"/>
+    <path d="M458 180v30" stroke="#283751" stroke-width="19" stroke-linecap="round"/>
+  </g>
+  <path d="m635 176 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#fff" opacity=".8"/>
+  <circle cx="170" cy="161" r="11" fill="#fff" opacity=".7"/>
+</svg>

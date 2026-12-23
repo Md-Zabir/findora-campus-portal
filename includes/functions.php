@@ -19,6 +19,23 @@ function url(string $path = ''): string
     return APP_URL . ($path === '' ? '' : '/' . ltrim($path, '/'));
 }
 
+function item_image_url(?string $filename): ?string
+{
+    if (!$filename || basename($filename) !== $filename) {
+        return null;
+    }
+
+    $sampleImages = [
+        'demo-earbuds.svg',
+        'demo-bottle.svg',
+        'demo-notebook.svg',
+        'demo-backpack.svg',
+        'demo-keys.svg',
+    ];
+    $directory = in_array($filename, $sampleImages, true) ? 'assets/images' : 'uploads';
+    return url($directory . '/' . rawurlencode($filename));
+}
+
 function redirect(string $path): never
 {
     header('Location: ' . url($path));
@@ -124,14 +141,14 @@ function page_header(string $title): void
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="University lost and found reporting and recovery portal">
-        <title><?= e($title) ?> | Campus Lost &amp; Found</title>
+        <title><?= e($title) ?> | Findora Campus Portal</title>
         <link href="<?= e(url('assets/vendor/bootstrap.min.css')) ?>" rel="stylesheet">
         <link href="<?= e(url('assets/css/style.css')) ?>" rel="stylesheet">
     </head>
     <body>
     <nav class="navbar navbar-expand-lg navbar-dark site-nav">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="<?= e($brandUrl) ?>">Campus<span class="brand-accent">Find</span></a>
+            <a class="navbar-brand fw-bold" href="<?= e($brandUrl) ?>">Find<span class="brand-accent">ora</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -179,7 +196,7 @@ function page_footer(): void
     </main>
     <footer class="site-footer">
         <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
-            <span>CampusFind &mdash; University Lost &amp; Found</span>
+            <span>Findora &mdash; Campus Lost &amp; Found</span>
             <span>Helping campus belongings find their way home.</span>
         </div>
     </footer>

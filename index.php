@@ -33,16 +33,20 @@ page_header('Find campus belongings');
 ?>
 <section class="hero mb-5">
     <div class="hero-copy">
-        <div class="eyebrow mb-2">Your campus community, connected</div>
-        <h1 class="display-5 fw-bold mb-3">Lost something? Found something?</h1>
-        <p class="fs-5 mb-4">A simple, trusted place for students to report belongings and help them find their way home.</p>
+        <div class="hero-kicker mb-3"><span class="hero-sparkle">✦</span> The campus lost &amp; found hub</div>
+        <h1 class="display-5 fw-bold mb-3">Lost something?<br>Find your way back to it.</h1>
+        <p class="fs-5 mb-4">Findora brings your campus community together to report, discover and reunite with the things that matter.</p>
         <?php if (!current_user()): ?>
             <a class="btn btn-light btn-lg text-primary fw-semibold me-2 mb-2" href="<?= e(url('register.php')) ?>">Join the community</a>
-            <a class="btn btn-outline-light btn-lg mb-2" href="<?= e(url('login.php')) ?>">Student sign in</a>
+            <a class="btn btn-outline-light btn-lg mb-2" href="<?= e(url('login.php')) ?>">Student sign in <span aria-hidden="true">&rarr;</span></a>
         <?php elseif (current_user()['role'] === 'student'): ?>
             <a class="btn btn-light btn-lg text-primary fw-semibold" href="<?= e(url('student/item-form.php')) ?>">Report an item</a>
         <?php endif; ?>
+        <div class="hero-points mt-4">
+            <span><i>01</i> Report it</span><span><i>02</i> Find a match</span><span><i>03</i> Reunite</span>
+        </div>
     </div>
+    <img class="hero-art" src="<?= e(url('assets/images/campus-hero.svg')) ?>" alt="A student and campus belongings illustration">
 </section>
 
 <section aria-labelledby="browse-title">
@@ -84,8 +88,9 @@ page_header('Find campus belongings');
             <?php foreach ($items as $item): ?>
                 <div class="col-12 col-sm-6 col-lg-4">
                     <article class="item-card">
-                        <?php if ($item['image']): ?>
-                            <img src="<?= e(url('uploads/' . rawurlencode($item['image']))) ?>" alt="<?= e($item['title']) ?>">
+                        <?php $imageUrl = item_image_url($item['image']); ?>
+                        <?php if ($imageUrl): ?>
+                            <img src="<?= e($imageUrl) ?>" alt="<?= e($item['title']) ?>">
                         <?php else: ?>
                             <div class="image-placeholder" aria-hidden="true"><?= $item['item_type'] === 'lost' ? '⌕' : '✓' ?></div>
                         <?php endif; ?>
